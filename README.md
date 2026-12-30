@@ -36,25 +36,6 @@ git clone https://github.com/marcipanc/tombbounders.git
 2. Открыть проект в Unity Hub
 3. Открыть сцену `Assets/_Project/Scenes/0.Bootstrap.unity` и нажать Play
 
-## Структура проекта
-
-Всё своё лежит в `Assets/_Project/`:
-
-* `Bootstrap/`, `Global/` — запуск игры и общие зависимости
-* `Runtime/Core/` — игровой цикл, уровни, оружие, ловушки, объекты, UI
-* `Runtime/Player/` — управление, здоровье и кошелёк игрока
-* `Runtime/Enemy/` — поведение врагов
-* `Runtime/Menu/` — главное меню и настройки
-* `Services/` — звук, ввод, сцены, настройки
-* `Scenes/` — `Bootstrap`, `Menu`, `Core`
-
-## Архитектура
-
-* Зависимости внедряются через Zenject, у каждой части игры свои инсталлеры
-* Объекты общаются через интерфейсы (`IDamageable`, `IInteractable` и другие) и события
-* Звук, ввод и загрузка сцен вынесены в отдельные сервисы
-* Параметры оружия и монет настраиваются через ScriptableObject
-
 ## Стек
 
 * C#, Unity 6 (URP 2D)
